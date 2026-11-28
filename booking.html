@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My booking — Velora (demo)</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F3EDE4">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/src/styles/site.css">
+</head>
+<body>
+<main class="wrap" style="padding-bottom:120px">
+  <header class="page-hero">
+    <div class="label" data-rise>My booking</div>
+    <h1 class="cut" style="margin-top:20px"><span class="ln"><span>Change of</span></span><span class="ln"><span><em>plans?</em></span></span></h1>
+    <p data-rise>Find your booking with the reference from your WhatsApp message and the mobile number you booked with. Changes are possible up to 3 hours before.</p>
+  </header>
+  <div id="view">
+    <form class="find" id="find" novalidate>
+      <label class="field"><span>Booking reference</span><input name="ref" placeholder="VL-XXXX" autocapitalize="characters" required></label>
+      <label class="field"><span>Mobile number</span><input name="phone" inputmode="tel" placeholder="07X XXX XXXX" required></label>
+      <button class="btn" type="submit">Find my booking <span class="arr"></span></button>
+      <p class="msg-bad" id="findErr" hidden>We couldn’t find a booking with those details.</p>
+    </form>
+  </div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script type="module" src="/src/site/booking.js"></script>
+</body>
+</html>

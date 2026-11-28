@@ -1,0 +1,94 @@
+{
+ "f": [
+  {
+   "id": "w-butterfly",
+   "label": "Butterfly layers",
+   "note": "Long, face-framing layers"
+  },
+  {
+   "id": "w-waves",
+   "label": "Long waves",
+   "note": "Soft blow-dry waves"
+  },
+  {
+   "id": "w-bob",
+   "label": "Italian bob",
+   "note": "Chin-length, airy"
+  },
+  {
+   "id": "w-bun",
+   "label": "Undone bun",
+   "note": "Loose top knot"
+  },
+  {
+   "id": "w-blowout",
+   "label": "Volume blowout",
+   "note": "Big layered finish"
+  }
+ ],
+ "m": [
+  {
+   "id": "m-quiff",
+   "label": "Classic quiff",
+   "note": "Swept up, tapered sides"
+  },
+  {
+   "id": "m-curtain",
+   "label": "Curtain fringe",
+   "note": "Middle part, soft"
+  },
+  {
+   "id": "m-crop",
+   "label": "Textured crop",
+   "note": "Fringe + mid fade"
+  },
+  {
+   "id": "m-tousled",
+   "label": "Tousled + clean shave",
+   "note": "Messy top, no beard"
+  },
+  {
+   "id": "m-buzz",
+   "label": "Buzz cut",
+   "note": "Short all over"
+  }
+ ],
+ "colours": {
+  "f": [
+   {
+    "id": "natural",
+    "label": "Natural"
+   },
+   {
+    "id": "espresso",
+    "label": "Espresso"
+   },
+   {
+    "id": "mocha",
+    "label": "Mocha"
+   },
+   {
+    "id": "burgundy",
+    "label": "Burgundy"
+   },
+   {
+    "id": "copper",
+    "label": "Copper"
+   }
+  ],
+  "m": [
+   {
+    "id": "natural",
+    "label": "Natural"
+   },
+   {
+    "id": "espresso",
+    "label": "Espresso"
+   },
+   {
+    "id": "copper",
+    "label": "Copper"
+   }
+  ]
+ }
+}

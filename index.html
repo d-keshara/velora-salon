@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velora — unisex salon in Anuradhapura (demo)</title>
+<meta name="description" content="Velora is a demo unisex salon website with live online booking: hair, colour, skin, nails and bridal in Anuradhapura.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F3EDE4">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/src/styles/site.css">
+</head>
+<body>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="label" data-rise>Hair · Skin · Nails · Bridal &nbsp;—&nbsp; Anuradhapura</div>
+      <h1 class="cut">
+        <span class="ln"><span>Unhurried</span></span>
+        <span class="ln"><span>care, <em>for</em></span></span>
+        <span class="ln"><span>every <em>one.</em></span></span>
+      </h1>
+      <div class="intro" data-rise>
+        <span class="no">No. 01</span>
+        <p>A unisex salon in the heart of Anuradhapura. Cuts, colour, skin and bridal work by a small team who take their time, open late every day of the week.</p>
+      </div>
+      <div class="cta" data-rise>
+        <a class="btn ox" href="/book.html">Book an appointment <span class="arr"></span></a>
+        <a class="ulink" href="/services.html">See the price list</a>
+      </div>
+      <dl class="hero-facts" data-rise>
+        <div><dt>Open</dt><dd>Every day<br>9 am – 10 pm</dd></div>
+        <div><dt>Team</dt><dd>Five stylists<br>for men &amp; women</dd></div>
+        <div><dt>Find us</dt><dd>New Town<br>Anuradhapura</dd></div>
+      </dl>
+    </div>
+
+    <figure class="hero-pic" id="heroPic" aria-roledescription="slideshow">
+      <div class="hp-stage">
+        <img class="on" src="/img/hair-04-1600.webp" alt="Long layered dark hair with a soft gloss" data-cap="Long layers, soft gloss">
+        <img src="/img/men-04-1600.webp" alt="A barber finishing a skin fade" data-cap="Skin fade, finished by hand">
+        <img src="/img/bri-04-1600.webp" alt="A bride in a red saree with gold jewellery" data-cap="Kandyan bride, dressed in-house">
+      </div>
+      <figcaption class="hp-cap">
+        <span class="hp-no" id="hpNo">01</span>
+        <span class="hp-text" id="hpText">Long layers, soft gloss</span>
+        <span class="hp-bar"><i id="hpBar"></i></span>
+        <span class="hp-count">/ 03</span>
+      </figcaption>
+    </figure>
+  </section>
+  </div>
+
+  <section class="sec looks" id="work">
+    <div class="wrap">
+      <div class="head" data-rise><span class="n">02</span><h2>Find your look</h2><span class="label">Same face · new cut · new colour</span></div>
+      <div class="look-app">
+        <div class="look-side">
+          <div class="who-toggle" role="tablist" aria-label="Model">
+            <button class="on" data-g="f" role="tab" aria-selected="true">Her</button>
+            <button data-g="m" role="tab" aria-selected="false">Him</button>
+            <span class="knob"></span>
+          </div>
+          <span class="label" style="display:block;margin:30px 0 8px">Cut</span>
+          <ol class="style-list" id="styleList"></ol>
+        </div>
+        <div class="look-stage">
+          <div class="look-frame" id="lookFrame">
+            <div class="look-pics" id="lookPics"></div>
+            <i class="look-blade"></i>
+          </div>
+          <div class="look-caption"><span id="lookNo">01</span><b id="lookName"></b><em id="lookNote"></em></div>
+        </div>
+        <div class="look-side right">
+          <span class="label" style="display:block;margin-bottom:12px">Colour</span>
+          <div class="swatches" id="swatches"></div>
+          <div class="look-book">
+            <span class="label">Your appointment</span>
+            <p id="lookBookText"></p>
+            <a class="btn ox" id="lookBook" href="/book.html">Book this look <span class="arr"></span></a>
+            <p class="note" style="margin-top:14px">Model images are AI-generated for this demo. Colours are previews, not a promise — we confirm at a free consultation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <p class="statement" id="statement">We cut, colour and care for men and women side by side. No rush between clients, no surprise prices, and a <em>chair that’s ready when you booked it.</em></p>
+      <div class="sig" data-rise>The Velora team, New Town</div>
+    </div>
+  </section>
+
+  <section class="sec menu-sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="head" data-rise><span class="n">03</span><h2>The menu</h2><a class="ulink" href="/services.html">Full price list</a></div>
+      <div class="booklet" id="booklet" data-rise>
+        <div class="page left" id="bkLeft"></div>
+        <div class="page right" id="bkRight"></div>
+        <nav class="bk-tabs" id="bkTabs" aria-label="Menu sections"></nav>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="split" id="bridal">
+    <div class="ph"><img src="/img/bri-04-1600.webp" alt="A bride in a red saree with gold jewellery" data-parallax="8"></div>
+    <div class="tx">
+      <div>
+        <div class="label">04 · Bridal</div>
+        <h2 class="cut" style="margin-top:22px">
+          <span class="ln"><span>Kandyan, Western,</span></span>
+          <span class="ln"><span><em>and everything</em></span></span>
+          <span class="ln"><span>in between.</span></span>
+        </h2>
+        <p style="margin-top:24px" data-rise>Trials a month before, a calm room on the morning, and a dresser who stays until the photos are done. Grooms get their own chair.</p>
+      </div>
+      <div data-rise>
+        <div class="pk"><span>Bridal trial</span><span class="num">8,000</span></div>
+        <div class="pk"><span>Kandyan bridal dressing</span><span class="num">from 45,000</span></div>
+        <div class="pk"><span>Western bridal dressing</span><span class="num">from 40,000</span></div>
+        <div class="pk"><span>Groom grooming package</span><span class="num">8,500</span></div>
+        <a class="btn" style="margin-top:30px" href="/book.html?s=b-trial">Book a bridal trial <span class="arr"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="team">
+    <div class="wrap">
+      <div class="head" data-rise><span class="n">05</span><h2>The team</h2><span class="label">Hover or tap a card</span></div>
+      <div class="team" id="teamGrid"></div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap live">
+      <div data-rise>
+        <div class="label">06 · Booking</div>
+        <h2>Pick a time that<br>actually exists.</h2>
+        <p>These are real free slots right now. Choose one and you’re two steps from a confirmed chair, with a WhatsApp confirmation and a reminder the day before.</p>
+      </div>
+      <div class="ticket" data-tilt="5" data-rise>
+        <div class="top"><b>Next free slots</b><span class="label" id="liveFor"></span></div>
+        <div class="who" id="liveChips"></div>
+        <div class="slot-list" id="liveSlots"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="visit2" id="visit">
+    <div class="v-map">
+      <iframe title="Map of New Town, Anuradhapura" loading="lazy"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=80.3990%2C8.3270%2C80.4200%2C8.3410&amp;layer=mapnik&amp;marker=8.3340%2C80.4095"></iframe>
+    </div>
+    <div class="v-panel">
+      <div class="label" style="color:var(--sand)">07 · Visit</div>
+      <h2 class="cut v-title"><span class="ln"><span>Find us in</span></span><span class="ln"><span><em>New Town.</em></span></span></h2>
+      <div class="v-status" id="vStatus"></div>
+      <div class="v-day" id="vDay">
+        <div class="v-bars" id="vBars"></div>
+        <div class="v-axis"><span>9 am</span><span>12</span><span>3 pm</span><span>6 pm</span><span>9 pm</span></div>
+        <p class="v-hint" id="vHint"></p>
+      </div>
+      <dl class="v-info">
+        <div><dt>Address</dt><dd>No. 00, Demo Road<br>New Town, Anuradhapura</dd></div>
+        <div><dt>Getting here</dt><dd>3 min from the Railway Station · free parking at the back</dd></div>
+        <div><dt>Call</dt><dd><a href="tel:0250000000">025 000 0000</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/94700000000" target="_blank" rel="noopener">070 000 0000</a></dd></div>
+      </dl>
+      <div class="v-actions">
+        <a class="btn" style="background:var(--paper);color:var(--ink)" href="https://www.openstreetmap.org/directions?to=8.3340%2C80.4095" target="_blank" rel="noopener">Get directions <span class="arr"></span></a>
+        <a class="ulink" style="color:var(--paper)" href="/booking.html">Change a booking</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="/src/site/home.js"></script>
+</body>
+</html>

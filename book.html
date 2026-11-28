@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an appointment — Velora (demo)</title>
+<meta name="description" content="Book a hair, skin, nails or bridal appointment at Velora. Only real free slots are shown.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F3EDE4">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/src/styles/site.css">
+</head>
+<body>
+<main class="wrap" id="app">
+  <div class="book-page">
+    <div>
+      <header class="book-head">
+        <div class="label" data-rise>Book an appointment</div>
+        <h1 class="cut" style="margin-top:16px"><span class="ln"><span>Your <em>chair,</em></span></span><span class="ln"><span>your time.</span></span></h1>
+      </header>
+      <div class="stepper" id="stepper">
+        <button data-step="0"><b>1</b>Services</button>
+        <button data-step="1"><b>2</b>Stylist</button>
+        <button data-step="2"><b>3</b>Time</button>
+        <button data-step="3"><b>4</b>Details</button>
+      </div>
+      <div class="stage">
+        <section class="step" data-step="0"><h2>What would you like?</h2><div class="svc-pick" id="svcPick"></div></section>
+        <section class="step" data-step="1" hidden><h2>Who would you like?</h2><p class="note" id="staffNote" style="margin:-8px 0 18px"></p><div class="people" id="people"></div></section>
+        <section class="step" data-step="2" hidden><h2>When suits you?</h2><div class="days" id="days"></div><div id="slots"></div></section>
+        <section class="step" data-step="3" hidden>
+          <h2>Your details</h2>
+          <form id="form" novalidate>
+            <label class="field" id="fName"><span>Name</span><input name="name" autocomplete="name" required><em class="err">Please add your name.</em></label>
+            <label class="field" id="fPhone"><span>Mobile number</span><input name="phone" inputmode="tel" autocomplete="tel" placeholder="07X XXX XXXX" required><em class="err">Enter a Sri Lankan mobile number, e.g. 071 234 5678.</em></label>
+            <label class="field"><span>Anything we should know? (optional)</span><textarea name="notes" placeholder="Allergies, a photo you'll bring, hair length…"></textarea></label>
+            <p class="note">This is a demo: nothing is really sent. We’ll show you the WhatsApp confirmation the salon would send.</p>
+          </form>
+        </section>
+      </div>
+    </div>
+    <aside class="summary" id="summary">
+      <h3>Your visit</h3>
+      <div id="sumList"></div>
+      <div class="when" id="sumWhen"></div>
+      <div class="tot"><span class="label">Total</span><b class="num" id="sumTot">LKR 0</b></div>
+      <button class="btn ox" id="next" disabled><span id="nextText">Choose a service</span> <span class="arr"></span></button>
+    </aside>
+  </div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script type="module" src="/src/site/book.js"></script>
+</body>
+</html>

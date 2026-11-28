@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services &amp; prices — Velora (demo)</title>
+<meta name="description" content="Velora's full price list in LKR: hair for women and men, colour, skin, nails and bridal.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F3EDE4">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/src/styles/site.css">
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <header class="page-hero">
+      <div class="label" data-rise>Price list · LKR</div>
+      <h1 class="cut" style="margin-top:20px">
+        <span class="ln"><span>Everything</span></span>
+        <span class="ln"><span>we <em>do,</em> priced.</span></span>
+      </h1>
+      <p data-rise>Tap + to add services, then pick a time. Prices marked “from” depend on hair length; we confirm before we start.</p>
+    </header>
+    <nav class="tabs" id="tabs" aria-label="Categories"></nav>
+    <div id="menu"></div>
+  </div>
+</main>
+<div class="basket" id="basket" aria-live="polite">
+  <span class="t"><b id="bCount">0</b><span id="bText"></span></span>
+  <a class="btn" id="bGo" href="/book.html">Choose a time <span class="arr"></span></a>
+</div>
+<script type="module" src="/src/site/services.js"></script>
+</body>
+</html>
