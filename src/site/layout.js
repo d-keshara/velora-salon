@@ -61,7 +61,7 @@ export function renderChrome(page) {
         <div><h4>Contact</h4>${salon.phone}<br>WhatsApp ${salon.whatsapp}<br>${salon.email}</div>
       </div>
       <div class="demo">
-        <span>Demo website by D. Kezara · Oreveon Technologies. Velora is not a real business; names, numbers and address are samples.</span>
+        <span>Demo website by <a href="https://dkezara.com">D Kezara</a>. Velora is not a real business; names, numbers and address are samples.</span>
         <span>Photos: Pexels · Look models: AI-generated</span>
       </div>
     </div>

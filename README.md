@@ -1,7 +1,7 @@
 # Velora — salon website & booking demo
 
 A demo website for a unisex salon in Anuradhapura, with live online booking and an owner dashboard.
-Built by D. Kezara (Oreveon Technologies). Velora is not a real business; names, numbers and address are samples.
+Built by D Kezara (https://dkezara.com). Velora is not a real business; names, numbers and address are samples.
 
 ## What's inside
 - **Customer site** — home page, price list, "Find your look" hairstyle and colour preview, 4-step booking with real free slots, manage/cancel a booking.
