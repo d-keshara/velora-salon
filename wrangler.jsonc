@@ -1,0 +1,10 @@
+// velora.dkezara.com: static demo on Cloudflare Workers static assets (no Worker code).
+// Cloudflare → Workers & Pages → Import a repository → this repo; name velora-demo,
+// build: npm run build, deploy: npx wrangler deploy (root directory: empty). Cloudflare Access: off.
+{
+  "name": "velora-demo",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "velora.dkezara.com", "custom_domain": true }],
+  "workers_dev": true
+}
